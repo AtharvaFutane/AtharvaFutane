@@ -1,6 +1,6 @@
 # Hi, I'm Atharva Futane 👋
 
-### Computer Engineering Student | Backend Developer
+### Computer Engineering Student | Full Stack Developer
 
 Passionate about building scalable web applications and continuously improving problem-solving skills through Data Structures and Algorithms.
 
@@ -8,11 +8,10 @@ Passionate about building scalable web applications and continuously improving p
 
 ## About Me
 
-- 🎓 Computer Engineering Student
+- 🎓 Computer Engineering Student at IIIT Nagpur
 - 💻 Interested in Backend Development
-- 🌱 Currently learning Node.js, Express.js, MongoDB, Docker, and DSA
 - 🚀 Building Full-Stack and AI-powered projects
-- 📍 Pune, Maharashtra, India
+- 📍 Nagpur, Maharashtra, India
 
 ---
 
@@ -21,7 +20,7 @@ Passionate about building scalable web applications and continuously improving p
 ### Languages
 - C++
 - JavaScript
-- Java
+- Python
 
 ### Frontend
 - React.js
@@ -55,6 +54,4 @@ Passionate about building scalable web applications and continuously improving p
 ---
 
 ## Connect With Me
-
-- LinkedIn: [Your LinkedIn URL]
 - Email: [Your Email]
