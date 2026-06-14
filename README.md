@@ -54,4 +54,4 @@ Passionate about building scalable web applications and continuously improving p
 ---
 
 ## Connect With Me
-- Email: [Your Email]
+- Email: atharvafutane20@gmail.com
